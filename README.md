@@ -20,3 +20,7 @@ Turn Markdown with LaTeX equations, Mermaid diagrams and Vega-Lite charts into f
 4. Review the result and download the file before the returned link expires. Review all warnings; the tool does not verify the accuracy of your academic work.
 
 You can use the web editor without installing the skill. This repository contains only public instructions and examples, not the PaperMD backend. The MCP service is remote and receives the submitted Markdown. Avoid sending sensitive content without authorization.
+
+## Verification status
+
+2026-12-30: the remote MCP accepted initialization, listed `basic`, `apa7` and `ieee`, and returned a DOCX conversion result without warnings. The generated download URL returned HTTP 400 in an independent download check; end-to-end file download and equation editability remain unverified. If you encounter this error, report it to the project rather than treating the generated file as downloaded.
