@@ -23,4 +23,4 @@ You can use the web editor without installing the skill. This repository contain
 
 ## Verification status
 
-2026-12-30: the remote MCP accepted initialization, listed `basic`, `apa7` and `ieee`, and returned a DOCX conversion result without warnings. The generated download URL returned HTTP 400 in an independent download check; end-to-end file download and equation editability remain unverified. If you encounter this error, report it to the project rather than treating the generated file as downloaded.
+2026-12-30: an end-to-end remote MCP protocol smoke test succeeded in production. The health endpoint returned HTTP 200; the service initialized with protocol version `2025-03-26`, listed tools and style profiles, and converted the synthetic physics example to APA 7 DOCX without warnings. The generated HTTPS download succeeded (37,615 bytes); the downloaded Word document contains one native editable OMML equation. The earlier HTTP 400 download issue is resolved. This test exercised the remote MCP protocol directly; installation and operation inside Claude Code, Cursor and Copilot have not been independently verified.
